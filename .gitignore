@@ -38,3 +38,4 @@ app/build/**
 /third_party/npu/jni/
 /third_party/npu/cache/
 __pycache__/
+.jb-backup/

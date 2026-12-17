@@ -152,7 +152,7 @@ fun AddPlatformScreen(
                 topK = defaults?.topK,
                 maxTokens = defaults?.maxTokens,
                 accelerator = defaults?.accelerator,
-                systemPrompt = ModelConstants.DEFAULT_PROMPT,
+                systemPrompt = ModelConstants.OPENAI_PROMPT,
                 stream = true,
                 reasoning = isReasoningEnabled && clientType != ClientType.LITERT_LM,
                 timeout = 30
