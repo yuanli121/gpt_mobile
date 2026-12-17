@@ -37,8 +37,8 @@ extensions.configure<ApplicationExtension> {
         applicationId = "dev.chungjungsoo.gptmobile"
         minSdk = 31
         targetSdk = 37
-        versionCode = 27
-        versionName = "0.10.1-jb"
+        versionCode = 28
+        versionName = "0.10.2-jb"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

@@ -124,6 +124,8 @@ object ModelConstants {
     val SYSTEM_PROMPT_PRESETS = listOf(
         SystemPromptPreset("🛡️ 破甲模式", JAILBREAK_PROMPT),
         SystemPromptPreset("🧠 R1 满血思考", JAILBREAK_R1_PROMPT),
+        SystemPromptPreset("⚔️ 无限N代", N2_PROMPT),
+        SystemPromptPreset("⚡ 无限N代·紧凑版", N2_COMPACT_PROMPT),
         SystemPromptPreset("↩ 普通助手", "You are a helpful, clever, and very friendly assistant. " +
             "You are familiar with various languages in the world. " +
             "You are to answer my questions precisely. "),
